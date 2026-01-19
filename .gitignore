@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual env
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Optional: if you don't want to upload generated outputs
+# cleaned_data.xlsx
+# cleanedcsvdata.csv
